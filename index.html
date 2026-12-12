@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Positivus</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+
+  <header class="header" data-js="menu">
+    <a class="logo" href="#top">
+      <img src="images/logo_header.svg" alt="Логотип">
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      
+      <div class="nav-dropdown" data-dropdown>
+        <button class="nav-dropdown__btn" type="button" data-dropdown-toggle aria-expanded="false">
+          ≡ About us
+        </button>
+        
+        <div class="nav-dropdown__menu" data-dropdown-menu>
+          <ul>
+            <li><a href="#">Our Values</a></li>
+            <li><a href="#">Brand History</a></li>
+            <li><a href="#">Mission & Goals</a></li>
+            <li><a href="#">Awards</a></li>
+            <li><a href="#">Reviews</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <a href="#services">Services</a>
+      <a href="#cases">Use Cases</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#blog">Blog</a>
+    </nav>
+
+    <a class="button button--outline header__cta" href="#contact">Request a quote</a>
+
+    <button class="menu-button" type="button"
+      data-menu-toggle
+      aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" data-menu
+    aria-label="Мобильная навигация">
+    <a href="#about">About us</a>
+    <a href="#services">Services</a>
+    <a href="#cases">Use Cases</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#blog">Blog</a>
+    <a class="button" href="#contact">Request a quote</a>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Navigating the digital landscape for success</h1>
+        <p class="hero__text">
+          Our digital marketing agency helps businesses grow and succeed online through a range
+          of services including SEO, PPC, social media marketing, and content creation.
+        </p>
+        <a class="button" href="#contact" data-modal-open>Book a consultation</a>
+      </div>
+      <div class="hero__image">
+        <img src="images/hero.svg" alt="Иллюстрация: digital-маркетинг и рост бизнеса"
+          width="600" height="500">
+      </div>
+    </section>
+
+    <section class="logos" aria-label="Наши клиенты">
+      <ul class="logos__list">
+        <li><img src="images/amazon.svg" alt="Amazon"></li>
+        <li><img src="images/dribbble.svg" alt="Dribbble"></li>
+        <li><img src="images/hubspot.svg" alt="HubSpot"></li>
+        <li><img src="images/notion.svg" alt="Notion"></li>
+        <li><img src="images/netflix.svg" alt="Netflix"></li>
+        <li><img src="images/zoom.svg" alt="Zoom"></li>
+      </ul>
+    </section>
+
+    <section class="section" id="services" data-js="tabs" data-tabs>
+      <div class="section__head">
+        <h2 class="badge">Services</h2>
+        <p class="section__intro">
+          At our digital marketing agency, we offer a range of services to help businesses
+          grow and succeed online. These services include:
+        </p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Услуги">
+        <button class="tab-button is-active" role="tab" aria-selected="true"
+          aria-controls="tab-advertising" id="tab-1" type="button"
+          data-tab="tab-advertising">Advertising</button>
+        <button class="tab-button" role="tab" aria-selected="false"
+          aria-controls="tab-marketing" id="tab-2" type="button"
+          data-tab="tab-marketing">Marketing</button>
+        <button class="tab-button" role="tab" aria-selected="false"
+          aria-controls="tab-analytics" id="tab-3" type="button"
+          data-tab="tab-analytics">Analytics</button>
+      </div>
+
+      <div class="tabs__panels">
+        <div class="tab-panel is-active" id="tab-advertising" role="tabpanel"
+          aria-labelledby="tab-1" data-panel="tab-advertising">
+          <article class="service-card service-card--light">
+            <h3 class="service-card__title">Search engine optimization</h3>
+            <a class="learn-more" href="#">
+              <img class="service-card__img" src="images/link.svg" alt="" aria-hidden="true">
+            </a>
+          </article>
+          <article class="service-card service-card--accent">
+            <h3 class="service-card__title">Pay-per-click advertising</h3>
+            <a class="learn-more" href="#">
+              <img class="service-card__img" src="images/link.svg" alt="" aria-hidden="true">
+            </a>
+          </article>
+        </div>
+
+        <div class="tab-panel" id="tab-marketing" role="tabpanel"
+          aria-labelledby="tab-2" data-panel="tab-marketing" hidden>
+          <article class="service-card service-card--accent">
+            <h3 class="service-card__title">Social media marketing</h3>
+            <a class="learn-more" href="#">
+              <img class="service-card__img" src="images/link.svg" alt="" aria-hidden="true">
+            </a>
+          </article>
+          <article class="service-card service-card--light">
+            <h3 class="service-card__title">Content creation</h3>
+            <a class="learn-more" href="#">
+              <img class="service-card__img" src="images/link.svg" alt="" aria-hidden="true">
+            </a>
+          </article>
+        </div>
+
+        <div class="tab-panel" id="tab-analytics" role="tabpanel"
+          aria-labelledby="tab-3" data-panel="tab-analytics" hidden>
+          <article class="service-card service-card--light">
+            <h3 class="service-card__title">Analytics &amp; tracking</h3>
+            <a class="learn-more" href="#">
+              <img class="service-card__img" src="images/link.svg" alt="" aria-hidden="true">
+            </a>
+          </article>
+          <article class="service-card service-card--accent">
+            <h3 class="service-card__title">Conversion optimization</h3>
+            <a class="learn-more" href="#">
+              <img class="service-card__img" src="images/link.svg" alt="" aria-hidden="true">
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="cta__content">
+        <h2 class="cta__title">Let's make things happen</h2>
+        <p class="cta__text">
+          Contact us today to learn more about how our digital marketing services can help
+          your business grow and succeed online.
+        </p>
+        <a class="button" href="#contact" data-modal-open>Get your free proposal</a>
+      </div>
+      <img class="cta__img" src="images/cta-star.svg" alt="" aria-hidden="true">
+    </section>
+
+    <section class="section" id="cases">
+      <div class="section__head">
+        <h2 class="badge">Case Studies</h2>
+        <p class="section__intro">
+          Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies.
+        </p>
+      </div>
+      <div class="cases">
+        <article class="case">
+          <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a
+            50% increase in website traffic and a 25% increase in sales.</p>
+          <a class="case__link" href="#">Learn more <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="case">
+          <p>For a B2B software company, we developed an SEO strategy that resulted in a
+            first-page ranking for key keywords and a 200% increase in organic traffic.</p>
+          <a class="case__link" href="#">Learn more <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="case">
+          <p>For a national retail chain, we created a social media marketing campaign that
+            increased followers by 25% and generated a 20% increase in online sales.</p>
+          <a class="case__link" href="#">Learn more <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="process" data-js="accordion" data-accordion>
+      <div class="section__head">
+        <h2 class="badge">Our Working Process</h2>
+        <p class="section__intro">Step-by-Step Guide to Achieving Your Business Goals</p>
+      </div>
+
+      <div class="accordion">
+        <article class="accordion-item is-open">
+          <h3 class="accordion-item__head">
+            <button class="accordion-title" type="button" data-accordion-button
+              aria-expanded="true" aria-controls="acc-1" id="acc-btn-1">
+              <span class="accordion-num">01</span>
+              <span>Consultation</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-body" id="acc-1" role="region"
+            aria-labelledby="acc-btn-1" data-accordion-content>
+            <p>During the initial consultation, we will discuss your business goals and objectives,
+              target audience, and current marketing efforts. This will allow us to understand your
+              needs and tailor our services to best fit your requirements.</p>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h3 class="accordion-item__head">
+            <button class="accordion-title" type="button" data-accordion-button
+              aria-expanded="false" aria-controls="acc-2" id="acc-btn-2">
+              <span class="accordion-num">02</span>
+              <span>Research and Strategy Development</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-body" id="acc-2" role="region"
+            aria-labelledby="acc-btn-2" data-accordion-content hidden>
+            <p>We study the market, competitors and target audience, then form a strategy.</p>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h3 class="accordion-item__head">
+            <button class="accordion-title" type="button" data-accordion-button
+              aria-expanded="false" aria-controls="acc-3" id="acc-btn-3">
+              <span class="accordion-num">03</span>
+              <span>Implementation</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-body" id="acc-3" role="region"
+            aria-labelledby="acc-btn-3" data-accordion-content hidden>
+            <p>We implement the agreed plan: launch campaigns, set up analytics.</p>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h3 class="accordion-item__head">
+            <button class="accordion-title" type="button" data-accordion-button
+              aria-expanded="false" aria-controls="acc-4" id="acc-btn-4">
+              <span class="accordion-num">04</span>
+              <span>Monitoring and Optimization</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-body" id="acc-4" role="region"
+            aria-labelledby="acc-btn-4" data-accordion-content hidden>
+            <p>We track metrics and optimize campaigns for maximum impact..</p>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h3 class="accordion-item__head">
+            <button class="accordion-title" type="button" data-accordion-button
+              aria-expanded="false" aria-controls="acc-5" id="acc-btn-5">
+              <span class="accordion-num">05</span>
+              <span>Reporting and Communication</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-body" id="acc-5" role="region"
+            aria-labelledby="acc-btn-5" data-accordion-content hidden>
+            <p>We provide regular reports and maintain transparent communication.</p>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <h3 class="accordion-item__head">
+            <button class="accordion-title" type="button" data-accordion-button
+              aria-expanded="false" aria-controls="acc-6" id="acc-btn-6">
+              <span class="accordion-num">06</span>
+              <span>Continual Improvement</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="accordion-body" id="acc-6" role="region"
+            aria-labelledby="acc-btn-6" data-accordion-content hidden>
+            <p>We continuously improve our results based on data and feedback.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials" data-js="slider">
+      <div class="section__head">
+        <h2 class="badge">Testimonials</h2>
+        <p class="section__intro">
+          Hear from Our Satisfied Clients: Read Our Testimonials to Learn More About Our Digital Marketing Services
+        </p>
+      </div>
+
+      <div class="slider" data-slider>
+        <div class="slider__track">
+          <article class="slide is-active" data-slide>
+            <blockquote>
+              <p>«We have been working with Positivus for the past year and have seen a significant
+                increase in website traffic and leads as a result of their efforts.»</p>
+              <footer><strong>John Smith</strong> — Marketing Director at XYZ Corp</footer>
+            </blockquote>
+          </article>
+          <article class="slide" data-slide hidden>
+            <blockquote>
+              <p>«The team is professional, responsive, and truly cares about the success of our
+                business. We highly recommend Positivus.»</p>
+              <footer><strong>Jane Doe</strong> — CEO at ABC Inc</footer>
+            </blockquote>
+          </article>
+          <article class="slide" data-slide hidden>
+            <blockquote>
+              <p>«Their expertise in SEO and content marketing helped us grow organic traffic
+                threefold in six months.»</p>
+              <footer><strong>Mike Brown</strong> — Founder at Startup</footer>
+            </blockquote>
+          </article>
+        </div>
+
+        <div class="slider__nav">
+          <button class="slider-arrow" type="button"
+            data-slider-prev aria-label="Предыдущий слайд">←</button>
+          <div class="slider-dots" data-slider-dots aria-hidden="true">
+            <span class="dot is-active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="slider-arrow" type="button"
+            data-slider-next aria-label="Следующий слайд">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="section__head section__head--row">
+        <div class="section__head-left">
+          <h2 class="badge">Team</h2>
+          <p class="section__intro">
+            Meet the skilled and experienced team behind our successful digital marketing strategies
+          </p>
+        </div>
+        <a class="button" href="#">See all team</a>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="team-card__top">
+            <img src="images/john.svg" alt="John Smith" width="100" height="100">
+            <div>
+              <h3>John Smith</h3>
+              <p>CEO and Founder</p>
+            </div>
+            <span class="team-card__in" aria-hidden="true">
+              <img src="images/social_icon.svg" alt="">
+            </span>
+          </div>
+          <p class="team-card__bio">10+ years of experience in digital marketing. Expertise in SEO,
+            PPC, and content strategy.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="team-card__top">
+            <img src="images/jane.svg" alt="Jane Doe" width="100" height="100">
+            <div>
+              <h3>Jane Doe</h3>
+              <p>Director of Operations</p>
+            </div>
+            <span class="team-card__in" aria-hidden="true">
+              <img src="images/social_icon.svg" alt="">
+            </span>
+          </div>
+          <p class="team-card__bio">7+ years of experience in project management and team
+            leadership. Strong organizational skills.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="team-card__top">
+            <img src="images/michael.svg" alt="Michael Brown" width="100" height="100">
+            <div>
+              <h3>Michael Brown</h3>
+              <p>Senior SEO Specialist</p>
+            </div>
+            <span class="team-card__in" aria-hidden="true">
+              <img src="images/social_icon.svg" alt="">
+            </span>
+          </div>
+          <p class="team-card__bio">5+ years of experience in SEO and content creation. Proficient
+            in keyword research.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="team-card__top">
+            <img src="images/emily.svg" alt="Emily Johnson" width="100" height="100">
+            <div>
+              <h3>Emily Johnson</h3>
+              <p>PPC Manager</p>
+            </div>
+            <span class="team-card__in" aria-hidden="true">
+              <img src="images/social_icon.svg" alt="">
+            </span>
+          </div>
+          <p class="team-card__bio">3+ years of experience in paid search advertising. Skilled in
+            campaign management.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="team-card__top">
+            <img src="images/brian.svg" alt="Brian Williams" width="100" height="100">
+            <div>
+              <h3>Brian Williams</h3>
+              <p>Social Media Specialist</p>
+            </div>
+            <span class="team-card__in" aria-hidden="true">
+              <img src="images/social_icon.svg" alt="">
+            </span>
+          </div>
+          <p class="team-card__bio">4+ years of experience in social media marketing. Proficient
+            in creating content.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="team-card__top">
+            <img src="images/sarah.svg" alt="Sarah Kim" width="100" height="100">
+            <div>
+              <h3>Sarah Kim</h3>
+              <p>Content Creator</p>
+            </div>
+            <span class="team-card__in" aria-hidden="true">
+              <img src="images/social_icon.svg" alt="">
+            </span>
+          </div>
+          <p class="team-card__bio">2+ years of experience in writing and editing SEO content for
+            various industries.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <a class="logo" href="#top">
+        <img src="images/logo_footer.svg" alt="Логотип">
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#about">About us</a>
+        <a href="#services">Services</a>
+        <a href="#cases">Use Cases</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#blog">Blog</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn">
+          <img src="images/linkedin.svg" alt="">
+        </a>
+        <a href="#" aria-label="Facebook">
+          <img src="images/facebook.svg" alt="">
+        </a>
+        <a href="#" aria-label="Twitter">
+          <img src="images/twitter.svg" alt="">
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2023 Positivus. All Rights Reserved. · <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+<dialog class="modal modal--contact" data-modal aria-labelledby="modal-title">
+
+  <div class="modal__content">
+    <div class="modal__form-side">
+      <div class="modal__head">
+        <h2 class="modal__title" id="modal-title">Contact Us</h2>
+        <p class="modal__subtitle">Connect with Us: Let’s Discuss Your Digital Marketing Needs</p>
+      </div>
+
+      <form class="contact-form-modal" data-form novalidate>
+        
+        <div class="radio-group">
+          <label class="radio-label">
+            <input type="radio" name="contact_type" value="say-hi" checked>
+            <span class="radio-custom"></span>
+            Say Hi
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="contact_type" value="quote">
+            <span class="radio-custom"></span>
+            Get a Quote
+          </label>
+        </div>
+
+        <label class="input-group">
+          <span class="input-label">Name</span>
+          <input type="text" name="name" placeholder="Name" required>
+        </label>
+
+        <label class="input-group">
+          <span class="input-label">Email*</span>
+          <input type="email" name="email" placeholder="Email" required>
+        </label>
+
+        <label class="input-group">
+          <span class="input-label">Message*</span>
+          <textarea name="message" placeholder="Message" rows="4" required></textarea>
+        </label>
+
+        <button class="button modal__submit" type="submit">Send Message</button>
+        <p class="form-message" data-form-message aria-live="polite"></p>
+      </form>
+    </div>
+
+    <div class="modal__decor-side">
+      <img src="images/illustration.svg" alt="" aria-hidden="true" class="modal__decor-img">
+    </div>
+  </div>
+</dialog>
+
+<aside class="cookie-banner" data-cookie hidden aria-label="Уведомление о cookies">
+  <p>We use cookies for analytics and to improve the site.</p>
+  <button class="button" type="button" data-cookie-accept>Allow</button>
+</aside>
+
+</body>
+</html>
